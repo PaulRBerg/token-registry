@@ -33,6 +33,8 @@ export type ChainShutdown = {
   since: string;
   /** Block of the operator's final-state snapshot, when one was published. */
   finalStateBlock?: number;
+  /** Chain where remaining funds can be claimed after live activity and ordinary withdrawals have ended. */
+  recoveryChainId?: number;
 };
 
 /** Explorer URL templates. `{address}` / `{tx_hash}` are substituted by callers. */

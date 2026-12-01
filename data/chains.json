@@ -740,6 +740,10 @@
       "category": "op-stack",
       "chainId": 81457,
       "coinGeckoPlatformId": "blast",
+      "defunct": {
+        "recoveryChainId": 1,
+        "since": "2026-11-03"
+      },
       "explorer": {
         "addressUrl": "https://blastscan.io/address/{address}",
         "txUrl": "https://blastscan.io/tx/{tx_hash}"

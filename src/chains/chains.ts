@@ -222,6 +222,11 @@ const LOCAL_CHAIN_METADATA = {
     accountActivityModel: "ethereum-eoa",
     category: "op-stack",
     coinGeckoPlatformId: "blast",
+    // The L1 portal paused ordinary withdrawals on 2026-11-03.
+    // https://etherscan.io/tx/0xb6a4d9395b1c2e4d925530acf5b5978959d17128297d0911b9c9c03150a25939
+    // The operator confirmed shutdown on 2026-11-04: https://x.com/blast/status/2117993462356197406
+    // Remaining eligible balances can be claimed on Ethereum: https://blast.io/
+    defunct: { recoveryChainId: 1, since: "2026-11-03" },
     name: "Blast",
     nativeCoinGeckoId: "ethereum",
     wrappedNativeAddress: "0x4300000000000000000000000000000000000004",
